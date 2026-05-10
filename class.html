@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+
+  <!-- ✅ IMPORTANT -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Classes - Siyapatha</title>
+
+  <!-- ✅ FIX (use / not \ ) -->
+  <link rel="stylesheet" href="css/class.css">
+</head>
+
+<body>
+
+<!-- NAV -->
+<nav>
+  <h2>සියපත</h2>
+
+  <!-- MOBILE MENU -->
+  <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+
+  <ul>
+    <li><a href="index.php">Home</a></li>
+    <li><a href="class.html" class="active">Classes</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="contact.html">Contact</a></li>
+    <li><a href="login.php" class="login">Login</a></li>
+    <li><a href="signup.php" class="signup">Signup</a></li>
+  </ul>
+</nav>
+
+<!-- HEADER -->
+<section class="hero">
+  <h1>Our Classes</h1>
+  <p>Grade 9 - 12 Sinhala Tuition</p>
+</section>
+
+<!-- CLASS CARDS -->
+<section class="classes">
+  <h2>Available Classes</h2>
+
+  <div class="card-container">
+
+    <a href="grade9.html" class="card">
+      <h3>Grade 9</h3>
+      <p>Click to open lessons</p>
+    </a>
+
+    <a href="grade10.html" class="card">
+      <h3>Grade 10</h3>
+      <p>Click to open lessons</p>
+    </a>
+
+    <a href="grade11.html" class="card">
+      <h3>Grade 11 (O/L)</h3>
+      <p>Click to open lessons</p>
+    </a>
+
+    <a href="grade12.html" class="card">
+      <h3>Grade 12 & 13 (A/L)</h3>
+      <p>Click to open lessons</p>
+    </a>
+
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-content">
+    <h3>සියපත</h3>
+    <p>Grade 9 - 12 Sinhala Tuition Classes</p>
+
+    <div class="footer-links">
+      <a href="index.php">Home</a>
+      <a href="class.html">Classes</a>
+      <a href="about.html">About</a> <!-- FIX -->
+      <a href="contact.html">Contact</a> <!-- FIX -->
+      <a href="login.php">Login</a>
+    </div>
+
+    <p class="copy">© 2026 Siyapatha. All Rights Reserved.</p>
+  </div>
+</footer>
+
+<!-- MOBILE MENU SCRIPT -->
+<script>
+function toggleMenu() {
+  document.querySelector("nav ul").classList.toggle("active");
+}
+</script>
+
+</body>
+</html>

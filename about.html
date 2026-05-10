@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>About - Siyapatha</title>
+
+  <!-- FIXED PATH -->
+  <link rel="stylesheet" href="css/about.css">
+</head>
+
+<body>
+
+<!-- ================= NAV ================= -->
+<nav>
+  <h2>සියපත</h2>
+
+  <div class="menu-toggle" id="menu-toggle">☰</div>
+
+  <ul id="nav-links">
+    <li><a href="index.php">Home</a></li>
+    <li><a href="class.html">Classes</a></li>
+    <li><a href="about.html" class="active">About</a></li>
+    <li><a href="contact.html">Contact</a></li>
+    <li><a href="login.php" class="login">Login</a></li>
+    <li><a href="signup.php" class="signup">Signup</a></li>
+  </ul>
+</nav>
+
+<!-- ================= HERO ================= -->
+<section class="hero">
+  <h1>About Us</h1>
+  <p>Learn more about Siyapatha Education</p>
+</section>
+
+<!-- ================= ABOUT ================= -->
+<section class="about-box">
+
+  <h2>About the Teacher</h2>
+
+  <p>
+    Siyapatha is a Sinhala tuition platform for students from Grade 9 to 13.
+    We focus on exam success, grammar understanding, and model paper practice.
+  </p>
+
+  <p>
+    Our mission is to help students achieve high results in Sinhala language
+    with simple and easy learning methods.
+  </p>
+
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer>
+  <div class="footer-content">
+    <h3>සියපත</h3>
+    <p>Grade 9 - 13 Sinhala Tuition Classes</p>
+
+    <div class="footer-links">
+      <a href="index.php">Home</a>
+      <a href="class.html">Classes</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+      <a href="login.php">Login</a>
+    </div>
+
+    <p class="copy">© 2026 Siyapatha. All Rights Reserved.</p>
+  </div>
+</footer>
+
+<!-- ================= JS MENU ================= -->
+<script>
+document.getElementById("menu-toggle").onclick = function(){
+  document.getElementById("nav-links").classList.toggle("show");
+}
+</script>
+
+</body>
+</html>

@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="si">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Grade 11 Sinhala Syllabus</title>
+
+  <link rel="stylesheet" href="css/grade11.css">
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav>
+  <h2 class="logo">සියපත</h2>
+
+  <!-- ☰ Hamburger -->
+  <div class="menu-toggle" id="menu-toggle">☰</div>
+
+  <ul id="nav-links">
+    <li><a href="index.php">Home</a></li>
+    <li><a href="class.html" class="active">Classes</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="contact.html">Contact</a></li>
+    <li><a href="login.php" class="login">Login</a></li>
+    <li><a href="signup.php" class="signup">Signup</a></li>
+  </ul>
+</nav>
+
+<!-- HEADER -->
+<header class="hero">
+  <h1>Grade 11 Sinhala Syllabus 📚</h1>
+  <p>All lessons & topics for Grade 11 students</p>
+</header>
+
+<!-- MAIN -->
+<main>
+  <section class="container">
+
+    <article class="card">
+      <h3>📖 Grammar</h3>
+      <ul>
+        <li>සමාස / සන්ධි ගැඹුරු අධ්‍යයනය</li>
+        <li>වාක්‍ය ව්‍යුහ විශ්ලේෂණය</li>
+        <li>ක්‍රියා පද භාවිතය</li>
+        <li>කාල භේද</li>
+      </ul>
+      <a href="#">Learn More →</a>
+    </article>
+
+    <article class="card">
+      <h3>✍️ Essay Writing</h3>
+      <ul>
+        <li>තාක්ෂණය සහ සමාජය</li>
+        <li>අධ්‍යාපනයේ අරමුණු</li>
+        <li>පරිසර ගැටළු</li>
+        <li>මගේ අනාගත වෘත්තිය</li>
+      </ul>
+      <a href="#">Learn More →</a>
+    </article>
+
+    <article class="card">
+      <h3>📚 Literature</h3>
+      <ul>
+        <li>කෙටි කතා විශ්ලේෂණය</li>
+        <li>කවි ගැඹුරු අර්ථ</li>
+        <li>සාහිත්‍ය පාඨ විවරණ</li>
+        <li>චරිත විශ්ලේෂණය</li>
+      </ul>
+      <a href="#">Learn More →</a>
+    </article>
+
+    <article class="card">
+      <h3>🧠 Practice</h3>
+      <ul>
+        <li>MCQ ප්‍රශ්න</li>
+        <li>රචනා පුහුණු</li>
+        <li>වාක්‍ය සංස්කරණ</li>
+        <li>පෙර පත්‍රිකා</li>
+      </ul>
+      <a href="#">Start Practice →</a>
+    </article>
+
+  </section>
+</main>
+
+<!-- FOOTER -->
+<footer style="text-align:center; padding:20px; opacity:0.7;">
+  <p>© 2026 සියපත | All Rights Reserved</p>
+</footer>
+
+<!-- JS (Hamburger Menu) -->
+<script>
+  const toggle = document.getElementById("menu-toggle");
+  const nav = document.getElementById("nav-links");
+
+  toggle.addEventListener("click", () => {
+    nav.classList.toggle("show");
+  });
+</script>
+
+</body>
+</html>
